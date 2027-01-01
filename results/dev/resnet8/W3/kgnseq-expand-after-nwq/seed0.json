@@ -1,0 +1,21 @@
+{
+ "net": "resnet8",
+ "bits": 3,
+ "method": "kgnseq",
+ "tag": "expand-after-nwq",
+ "seed": 0,
+ "split": "dev",
+ "device": "cpu",
+ "calib_seconds": 193.15561652183533,
+ "calib_loss": 5.277374804019928,
+ "calib_loss_rtn": 762.708740234375,
+ "settings": {
+  "seed": 0,
+  "init": "results/dev/resnet8/W3/nwq-lr0.03/seed0.npz",
+  "kind": "expand",
+  "holdout": true
+ },
+ "torch": "2.16.0+cpu",
+ "accuracy": 0.9088,
+ "agreement": 0.9488
+}

@@ -1,0 +1,35 @@
+{
+ "net": "resnet8",
+ "bits": 3,
+ "method": "adaround",
+ "tag": "norm1",
+ "seed": 0,
+ "split": "heldout",
+ "device": "cpu",
+ "calib_seconds": 4084.364129781723,
+ "calib_loss": 17.68226432800293,
+ "calib_loss_rtn": 762.708740234375,
+ "settings": {
+  "seed": 0,
+  "cfg": {
+   "iters": 20000,
+   "batch": 32,
+   "lr": 0.001,
+   "weight": 1.0,
+   "b_start": 20.0,
+   "b_end": 2.0,
+   "warmup": 0.2,
+   "tau_start": 1.0,
+   "tau_end": 0.01,
+   "norm": true,
+   "crop": 0,
+   "ar": true,
+   "checkpoint": "results/cache/ckpt/heldout/resnet8/W3/adaround-norm1/seed0.pt",
+   "max_minutes": 40.0
+  }
+ },
+ "torch": "2.16.0+cpu",
+ "accuracy": 0.8267,
+ "agreement": 0.8943,
+ "accuracy_perf200": 0.805
+}

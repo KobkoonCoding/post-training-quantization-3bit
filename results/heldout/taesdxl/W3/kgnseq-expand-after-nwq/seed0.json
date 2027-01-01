@@ -1,0 +1,25 @@
+{
+ "net": "taesdxl",
+ "bits": 3,
+ "method": "kgnseq",
+ "tag": "expand-after-nwq",
+ "seed": 0,
+ "split": "heldout",
+ "device": "cuda",
+ "calib_seconds": 1058.7788801193237,
+ "calib_loss": 175.1020863056183,
+ "calib_loss_rtn": 1557.7855186462402,
+ "settings": {
+  "seed": 0,
+  "init": "results/codes/heldout/taesdxl/W3/nwq-lr0.03-i2000/seed0.npz",
+  "kind": "expand",
+  "holdout": true
+ },
+ "torch": "2.11.0+cu130",
+ "psnr_float": 24.795619484329222,
+ "psnr_orig": 23.06041765270233,
+ "lpips_float": 0.18246587170027195,
+ "fid_orig": 38.56498739829351,
+ "kid_orig": 0.02179778122574255,
+ "kid_orig_std": 0.0012286925585305048
+}

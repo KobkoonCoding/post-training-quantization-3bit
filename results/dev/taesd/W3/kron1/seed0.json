@@ -1,0 +1,19 @@
+{
+ "net": "taesd",
+ "bits": 3,
+ "method": "kron1",
+ "tag": "",
+ "seed": 0,
+ "split": "dev",
+ "device": "xpu",
+ "calib_seconds": 41.05849361419678,
+ "calib_loss": 260.21086072921753,
+ "calib_loss_rtn": 1207.962158203125,
+ "settings": {
+  "seed": 0
+ },
+ "torch": "2.16.0+xpu",
+ "psnr_float": 22.986673904418947,
+ "psnr_orig": 20.599560470581054,
+ "lpips_float": 0.0868839584738016
+}

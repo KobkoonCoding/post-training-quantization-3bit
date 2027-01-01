@@ -1,0 +1,18 @@
+{
+ "net": "resnet8",
+ "bits": 4,
+ "method": "gptq",
+ "tag": "",
+ "seed": 1,
+ "split": "dev",
+ "device": "cpu",
+ "calib_seconds": 6.364292144775391,
+ "calib_loss": 8.793928742408752,
+ "calib_loss_rtn": 125.1567029953003,
+ "settings": {
+  "seed": 1
+ },
+ "torch": "2.16.0+xpu",
+ "accuracy": 0.9048,
+ "agreement": 0.9506
+}

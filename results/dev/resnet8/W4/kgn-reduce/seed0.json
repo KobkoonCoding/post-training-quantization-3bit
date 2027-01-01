@@ -1,0 +1,20 @@
+{
+ "net": "resnet8",
+ "bits": 4,
+ "method": "kgn",
+ "tag": "reduce",
+ "seed": 0,
+ "split": "dev",
+ "device": "cpu",
+ "calib_seconds": 94.47234845161438,
+ "calib_loss": 7.309787690639496,
+ "calib_loss_rtn": 124.11161518096924,
+ "settings": {
+  "seed": 0,
+  "kind": "reduce",
+  "holdout": true
+ },
+ "torch": "2.16.0+xpu",
+ "accuracy": 0.9136,
+ "agreement": 0.954
+}

@@ -1,0 +1,22 @@
+{
+ "net": "taesdxl",
+ "bits": 3,
+ "method": "gptq",
+ "tag": "",
+ "seed": 2,
+ "split": "heldout",
+ "device": "cuda",
+ "calib_seconds": 72.71418690681458,
+ "calib_loss": 804.5385189056396,
+ "calib_loss_rtn": 1605.5767707824707,
+ "settings": {
+  "seed": 2
+ },
+ "torch": "2.11.0+cu130",
+ "psnr_float": 19.279485058403015,
+ "psnr_orig": 18.841285103607177,
+ "lpips_float": 0.25776566421091557,
+ "fid_orig": 83.83026742699366,
+ "kid_orig": 0.0673568681417805,
+ "kid_orig_std": 0.0027062849263486126
+}

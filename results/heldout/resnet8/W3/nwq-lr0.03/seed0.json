@@ -1,0 +1,33 @@
+{
+ "net": "resnet8",
+ "bits": 3,
+ "method": "nwq",
+ "tag": "lr0.03",
+ "seed": 0,
+ "split": "heldout",
+ "device": "cpu",
+ "calib_seconds": 5068.223488330841,
+ "calib_loss": 6.053706645965576,
+ "calib_loss_rtn": 762.708740234375,
+ "settings": {
+  "seed": 0,
+  "cfg": {
+   "iters": 20000,
+   "batch": 32,
+   "lr": 0.03,
+   "weight": 0.01,
+   "b_start": 20.0,
+   "b_end": 2.0,
+   "warmup": 0.2,
+   "tau_start": 1.0,
+   "tau_end": 0.01,
+   "norm": false,
+   "crop": 0,
+   "ar": true
+  }
+ },
+ "torch": "2.16.0+cpu",
+ "accuracy": 0.8571,
+ "agreement": 0.9373,
+ "accuracy_perf200": 0.835
+}

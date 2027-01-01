@@ -1,0 +1,6 @@
+{
+ "test_accuracy": 0.8719000220298767,
+ "perf200_accuracy": 0.8700000047683716,
+ "published_perf200": 0.87,
+ "source": "MLPerf Tiny v0.7, arXiv 2106.07597"
+}

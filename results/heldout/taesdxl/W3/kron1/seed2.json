@@ -1,0 +1,22 @@
+{
+ "net": "taesdxl",
+ "bits": 3,
+ "method": "kron1",
+ "tag": "",
+ "seed": 2,
+ "split": "heldout",
+ "device": "cuda",
+ "calib_seconds": 18.195724725723267,
+ "calib_loss": 908.5112171173096,
+ "calib_loss_rtn": 1605.5767707824707,
+ "settings": {
+  "seed": 2
+ },
+ "torch": "2.11.0+cu130",
+ "psnr_float": 18.821109579849242,
+ "psnr_orig": 18.454966250228882,
+ "lpips_float": 0.3275804481908679,
+ "fid_orig": 96.72012620214059,
+ "kid_orig": 0.07659925698864205,
+ "kid_orig_std": 0.0024094819747978325
+}

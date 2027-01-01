@@ -1,0 +1,8 @@
+{
+ "net": "taesdxl",
+ "method": "entropy",
+ "split": "dev",
+ "psnr_float": 31.930116729736326,
+ "lpips_float": 0.014047350346110762,
+ "images": 500
+}

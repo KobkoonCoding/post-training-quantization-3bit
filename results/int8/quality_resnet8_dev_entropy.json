@@ -1,0 +1,9 @@
+{
+ "net": "resnet8",
+ "method": "entropy",
+ "split": "dev",
+ "accuracy_float": 93.02,
+ "accuracy_int8": 93.0,
+ "agreement": 98.7,
+ "images": 5000
+}

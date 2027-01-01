@@ -1,0 +1,8 @@
+{
+ "net": "taesdxl",
+ "method": "percentile",
+ "split": "dev",
+ "psnr_float": 32.43974045944214,
+ "lpips_float": 0.012322057864628732,
+ "images": 500
+}

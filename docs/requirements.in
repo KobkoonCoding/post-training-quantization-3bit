@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0
+torchvision==0.29.2
+numpy
+scipy
+numba
+h5py
+safetensors
+pillow
+lpips==0.1.4
+pytorch-fid==0.3.0
+matplotlib
+pytest
+onnx==1.24.0
+onnxruntime==1.32.0

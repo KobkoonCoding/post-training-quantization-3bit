@@ -1,0 +1,19 @@
+{
+ "net": "resnet8",
+ "bits": 3,
+ "method": "pv",
+ "tag": "",
+ "seed": 0,
+ "split": "heldout",
+ "device": "cpu",
+ "calib_seconds": 8.176297426223755,
+ "calib_loss": 31.743178367614746,
+ "calib_loss_rtn": 762.708740234375,
+ "settings": {
+  "seed": 0
+ },
+ "torch": "2.16.0+xpu",
+ "accuracy": 0.8316,
+ "agreement": 0.8907,
+ "accuracy_perf200": 0.82
+}

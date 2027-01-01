@@ -1,0 +1,14 @@
+.venv/
+/data/
+/models/
+__pycache__/
+*.pt
+.numba/
+*.pdf
+results/codes/
+results/cache/
+*.egg-info/
+examples/decoder_3bit_*.safetensors
+figures/
+.pytest_cache/
+results/quick/

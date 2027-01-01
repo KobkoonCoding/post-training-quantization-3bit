@@ -1,0 +1,20 @@
+{
+ "resnet8": {
+  "method": "percentile",
+  "by": "agreement",
+  "dev": {
+   "minmax": 98.7,
+   "percentile": 98.78,
+   "entropy": 98.7
+  }
+ },
+ "taesdxl": {
+  "method": "percentile",
+  "by": "psnr_float",
+  "dev": {
+   "minmax": 31.930116729736326,
+   "percentile": 32.43974045944214,
+   "entropy": 31.930116729736326
+  }
+ }
+}

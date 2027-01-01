@@ -1,0 +1,33 @@
+{
+ "net": "taesd",
+ "bits": 3,
+ "method": "brecq",
+ "tag": "i2k-official",
+ "seed": 0,
+ "split": "dev",
+ "device": "xpu",
+ "calib_seconds": 514.8719129562378,
+ "calib_loss": 135.62616348266602,
+ "calib_loss_rtn": 1207.962158203125,
+ "settings": {
+  "seed": 0,
+  "cfg": {
+   "iters": 2000,
+   "batch": 32,
+   "lr": 0.001,
+   "weight": 0.01,
+   "b_start": 20.0,
+   "b_end": 2.0,
+   "warmup": 0.2,
+   "tau_start": 1.0,
+   "tau_end": 0.01,
+   "norm": false,
+   "crop": 32,
+   "ar": true
+  }
+ },
+ "torch": "2.16.0+xpu",
+ "psnr_float": 25.66030666732788,
+ "psnr_orig": 22.178397985458375,
+ "lpips_float": 0.1106735116019845
+}

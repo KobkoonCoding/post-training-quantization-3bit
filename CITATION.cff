@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+type: software
+title: "Shrink an image model 10× and keep the picture"
+abstract: >-
+  Rounds the weights of an image decoder (TAESD-XL) and a tiny classifier (MLPerf Tiny ResNet-8) to 3 and 4 bits by
+  damped Gauss-Newton steps on the whole-number codes that lower the error of the network's final output, and compares
+  this with six published rounding methods on held-out data.
+authors:
+  - given-names: Kobkoon
+    family-names: Janngam
+    website: https://kobkoon.optimizecoe.com
+repository-code: https://github.com/KobkoonCoding/post-training-quantization-3bit
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+keywords:
+  - post-training quantization
+  - efficient machine learning
+  - model compression
+  - quantization
+  - Gauss-Newton
+  - image decoder
+  - PyTorch

@@ -1,0 +1,32 @@
+{
+ "net": "resnet8",
+ "bits": 4,
+ "method": "brecq",
+ "tag": "norm0.01",
+ "seed": 0,
+ "split": "dev",
+ "device": "cpu",
+ "calib_seconds": 1185.195428609848,
+ "calib_loss": 14.182814717292786,
+ "calib_loss_rtn": 124.11161518096924,
+ "settings": {
+  "seed": 0,
+  "cfg": {
+   "iters": 20000,
+   "batch": 32,
+   "lr": 0.001,
+   "weight": 0.01,
+   "b_start": 20.0,
+   "b_end": 2.0,
+   "warmup": 0.2,
+   "tau_start": 1.0,
+   "tau_end": 0.01,
+   "norm": true,
+   "crop": 0,
+   "ar": true
+  }
+ },
+ "torch": "2.16.0+cpu",
+ "accuracy": 0.8938,
+ "agreement": 0.9222
+}

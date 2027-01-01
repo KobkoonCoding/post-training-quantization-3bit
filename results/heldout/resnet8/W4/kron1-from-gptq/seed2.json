@@ -1,0 +1,20 @@
+{
+ "net": "resnet8",
+ "bits": 4,
+ "method": "kron1",
+ "tag": "from-gptq",
+ "seed": 2,
+ "split": "heldout",
+ "device": "cpu",
+ "calib_seconds": 11.252750158309937,
+ "calib_loss": 6.30735182762146,
+ "calib_loss_rtn": 121.63747882843018,
+ "settings": {
+  "seed": 2,
+  "init": "gptq"
+ },
+ "torch": "2.16.0+xpu",
+ "accuracy": 0.8644,
+ "agreement": 0.954,
+ "accuracy_perf200": 0.86
+}

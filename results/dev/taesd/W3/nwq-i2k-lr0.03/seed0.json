@@ -1,0 +1,33 @@
+{
+ "net": "taesd",
+ "bits": 3,
+ "method": "nwq",
+ "tag": "i2k-lr0.03",
+ "seed": 0,
+ "split": "dev",
+ "device": "xpu",
+ "calib_seconds": 845.8464019298553,
+ "calib_loss": 123.0774838924408,
+ "calib_loss_rtn": 1207.962158203125,
+ "settings": {
+  "seed": 0,
+  "cfg": {
+   "iters": 2000,
+   "batch": 32,
+   "lr": 0.03,
+   "weight": 0.01,
+   "b_start": 20.0,
+   "b_end": 2.0,
+   "warmup": 0.2,
+   "tau_start": 1.0,
+   "tau_end": 0.01,
+   "norm": false,
+   "crop": 8,
+   "ar": true
+  }
+ },
+ "torch": "2.16.0+xpu",
+ "psnr_float": 25.959813568115234,
+ "psnr_orig": 22.054726970672608,
+ "lpips_float": 0.07959422255679965
+}

@@ -1,0 +1,24 @@
+{
+ "net": "taesdxl",
+ "bits": 3,
+ "method": "kgnseq",
+ "tag": "expand",
+ "seed": 0,
+ "split": "heldout",
+ "device": "xpu",
+ "calib_seconds": 1696.1738376617432,
+ "calib_loss": 240.9325304031372,
+ "calib_loss_rtn": 1557.785701751709,
+ "settings": {
+  "seed": 0,
+  "kind": "expand",
+  "holdout": true
+ },
+ "torch": "2.16.0+xpu",
+ "psnr_float": 23.335340091896057,
+ "psnr_orig": 22.379495223236084,
+ "lpips_float": 0.2511471029937267,
+ "fid_orig": 53.14137777627025,
+ "kid_orig": 0.030943801074703917,
+ "kid_orig_std": 0.0014284784182216127
+}

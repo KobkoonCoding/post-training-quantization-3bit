@@ -1,0 +1,166 @@
+{
+ "decoder": {
+  "nwq": {
+   "scores": {
+    "i2k-lr0.001": 24.830160205841064,
+    "i2k-lr0.003": 25.3906632232666,
+    "i2k-lr0.01": 25.49977011489868,
+    "i2k-lr0.03": 25.959813568115234
+   },
+   "best": "i2k-lr0.03",
+   "args": [
+    "--lr",
+    "0.03",
+    "--crop",
+    "8"
+   ],
+   "complete": true
+  },
+  "brecq": {
+   "scores": {
+    "i2k-official": 25.66030666732788,
+    "i2k-norm0.01": 24.14901268386841,
+    "i2k-norm0.1": 24.103170196533203,
+    "i2k-norm1": 24.311775650024416
+   },
+   "best": "i2k-official",
+   "args": [
+    "--crop",
+    "32"
+   ],
+   "complete": true
+  },
+  "adaround": {
+   "scores": {
+    "i2k-official": null,
+    "i2k-norm0.01": null,
+    "i2k-norm0.1": null,
+    "i2k-norm1": null
+   },
+   "best": null,
+   "args": null,
+   "complete": false
+  },
+  "kgn": {
+   "scores": {
+    "kgnseq-expand": 25.415237560272217,
+    "kgnseq-reduce": null,
+    "kgn-expand": 24.685721660614014,
+    "kgn-reduce": null
+   },
+   "best": "kgnseq-expand",
+   "complete": false
+  },
+  "iters": 2000
+ },
+ "resnet8": {
+  "W3": {
+   "nwq": {
+    "scores": {
+     "lr0.001": 0.8078,
+     "lr0.003": 0.882,
+     "lr0.01": 0.8946,
+     "lr0.03": 0.9066
+    },
+    "best": "lr0.03",
+    "args": [
+     "--lr",
+     "0.03"
+    ],
+    "complete": true
+   },
+   "brecq": {
+    "scores": {
+     "official": 0.8726,
+     "norm0.01": 0.8488,
+     "norm0.1": 0.8628,
+     "norm1": 0.8922
+    },
+    "best": "norm1",
+    "args": [
+     "--norm",
+     "--weight",
+     "1"
+    ],
+    "complete": true
+   },
+   "adaround": {
+    "scores": {
+     "official": 0.8694,
+     "norm0.01": 0.8416,
+     "norm0.1": 0.8566,
+     "norm1": 0.875
+    },
+    "best": "norm1",
+    "args": [
+     "--norm",
+     "--weight",
+     "1"
+    ],
+    "complete": true
+   },
+   "kgn": {
+    "scores": {
+     "kgnseq-expand": 0.8902000000000001,
+     "kgnseq-reduce": 0.878,
+     "kgn-expand": 0.8824000000000001,
+     "kgn-reduce": 0.8717333333333332
+    },
+    "best": "kgnseq-expand",
+    "complete": true
+   }
+  },
+  "W4": {
+   "nwq": {
+    "scores": {
+     "lr0.001": 0.9128,
+     "lr0.003": 0.9062,
+     "lr0.01": 0.9194,
+     "lr0.03": 0.9198
+    },
+    "best": "lr0.03",
+    "args": [
+     "--lr",
+     "0.03"
+    ],
+    "complete": true
+   },
+   "brecq": {
+    "scores": {
+     "official": 0.9198,
+     "norm0.01": 0.8938,
+     "norm0.1": 0.9124,
+     "norm1": 0.9098
+    },
+    "best": "official",
+    "args": [],
+    "complete": true
+   },
+   "adaround": {
+    "scores": {
+     "official": 0.9164,
+     "norm0.01": 0.9006,
+     "norm0.1": 0.8992,
+     "norm1": 0.9218
+    },
+    "best": "norm1",
+    "args": [
+     "--norm",
+     "--weight",
+     "1"
+    ],
+    "complete": true
+   },
+   "kgn": {
+    "scores": {
+     "kgnseq-expand": 0.9206,
+     "kgnseq-reduce": 0.9178000000000001,
+     "kgn-expand": 0.9164666666666665,
+     "kgn-reduce": 0.9147333333333334
+    },
+    "best": "kgnseq-expand",
+    "complete": true
+   }
+  }
+ }
+}

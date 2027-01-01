@@ -1,0 +1,33 @@
+{
+ "net": "taesd",
+ "bits": 3,
+ "method": "adaround",
+ "tag": "t200",
+ "seed": 0,
+ "split": "dev",
+ "device": "xpu",
+ "calib_seconds": 593.7456698417664,
+ "calib_loss": 770.0654964447021,
+ "calib_loss_rtn": 1207.962158203125,
+ "settings": {
+  "seed": 0,
+  "cfg": {
+   "iters": 200,
+   "batch": 32,
+   "lr": 0.001,
+   "weight": 0.01,
+   "b_start": 20.0,
+   "b_end": 2.0,
+   "warmup": 0.2,
+   "tau_start": 1.0,
+   "tau_end": 0.01,
+   "norm": false,
+   "crop": 0,
+   "ar": true
+  }
+ },
+ "torch": "2.16.0+xpu",
+ "psnr_float": 18.47287193107605,
+ "psnr_orig": 17.56825247001648,
+ "lpips_float": 0.18622921951115132
+}

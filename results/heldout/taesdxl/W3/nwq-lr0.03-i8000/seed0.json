@@ -1,0 +1,38 @@
+{
+ "net": "taesdxl",
+ "bits": 3,
+ "method": "nwq",
+ "tag": "lr0.03-i8000",
+ "seed": 0,
+ "split": "heldout",
+ "device": "cuda",
+ "calib_seconds": 1543.8464970588684,
+ "calib_loss": 307.57972383499146,
+ "calib_loss_rtn": 1557.7855186462402,
+ "settings": {
+  "seed": 0,
+  "cfg": {
+   "iters": 8000,
+   "batch": 32,
+   "lr": 0.03,
+   "weight": 0.01,
+   "b_start": 20.0,
+   "b_end": 2.0,
+   "warmup": 0.2,
+   "tau_start": 1.0,
+   "tau_end": 0.01,
+   "norm": false,
+   "crop": 8,
+   "ar": true,
+   "checkpoint": "results/cache/ckpt/heldout/taesdxl/W3/nwq-lr0.03-i8000/seed0.pt",
+   "max_minutes": 600.0
+  }
+ },
+ "torch": "2.11.0+cu130",
+ "psnr_float": 23.07040035095215,
+ "psnr_orig": 21.86872203464508,
+ "lpips_float": 0.19159434240013362,
+ "fid_orig": 45.5653145016264,
+ "kid_orig": 0.02835355410529356,
+ "kid_orig_std": 0.0015570144119368607
+}

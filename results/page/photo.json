@@ -1,0 +1,25 @@
+{
+ "net": "taesdxl",
+ "split": "heldout",
+ "seed": 0,
+ "index": 3685,
+ "detail": [
+  32,
+  0,
+  64
+ ],
+ "psnr_vs_float": {
+  "careless": 14.20574951171875,
+  "ours": 23.966886520385742,
+  "rival": 25.169431686401367,
+  "combo": 26.901084899902344
+ },
+ "gain_db": 9.76114273071289,
+ "median_gain_all_db": 7.3881001472473145,
+ "mean_gain_db": 7.688584879493713,
+ "labels": {
+  "ours": "kgnseq-expand",
+  "rival": "nwq-lr0.03-i2000",
+  "combo": "kgnseq-expand-after-nwq"
+ }
+}

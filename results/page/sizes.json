@@ -1,0 +1,14 @@
+{
+ "taesdxl": {
+  "float32_bytes": 4895612,
+  "weights": 1220544,
+  "w3_bytes": 484008,
+  "w4_bytes": 636576
+ },
+ "resnet8": {
+  "float32_bytes": 312368,
+  "weights": 77360,
+  "w3_bytes": 34482,
+  "w4_bytes": 44152
+ }
+}

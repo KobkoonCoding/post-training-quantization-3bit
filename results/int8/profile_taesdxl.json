@@ -1,0 +1,25 @@
+{
+ "net": "taesdxl",
+ "method": "percentile",
+ "share_percent": {
+  "float": {
+   "Conv": 98.9,
+   "Upsample": 1.1,
+   "ReorderOutput": 0.0,
+   "Div": 0.0,
+   "Mul": 0.0,
+   "Tanh": 0.0
+  },
+  "int8": {
+   "QLinearConv": 93.9,
+   "Resize": 4.4,
+   "QLinearAdd": 1.5,
+   "DequantizeLinear": 0.1,
+   "Transpose": 0.1,
+   "QLinearMul": 0.0,
+   "Div": 0.0,
+   "QuantizeLinear": 0.0,
+   "Tanh": 0.0
+  }
+ }
+}

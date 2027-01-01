@@ -1,0 +1,44 @@
+{
+ "ours": "kgnseq-expand-after-nwq",
+ "rows": [
+  {
+   "net": "taesdxl",
+   "bits": 3,
+   "baseline": "nwq-lr0.03-i8000",
+   "seeds": [
+    3,
+    3
+   ],
+   "gain": 1.7379199235280358,
+   "ci95": [
+    1.7195889006137848,
+    1.756638772427241
+   ],
+   "min_gain": 0.2,
+   "win": true
+  },
+  {
+   "net": "taesdxl",
+   "bits": 3,
+   "baseline": "nwq-lr0.03-i2000",
+   "seeds": [
+    3,
+    3
+   ],
+   "gain": 1.449640584818522,
+   "ci95": [
+    1.435878633038203,
+    1.4637658953253427
+   ],
+   "min_gain": 0.2,
+   "win": true
+  }
+ ],
+ "verdict": {
+  "cells_won": 1,
+  "cells": 1,
+  "cells_complete": 1,
+  "needed": 1,
+  "note": "decision rule: a win against both NWQ runs in this setting; settings run: 1; a setting with a missing baseline is not counted as won"
+ }
+}

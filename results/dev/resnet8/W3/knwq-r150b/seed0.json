@@ -1,0 +1,19 @@
+{
+ "net": "resnet8",
+ "bits": 3,
+ "method": "knwq",
+ "tag": "r150b",
+ "seed": 0,
+ "split": "dev",
+ "device": "cpu",
+ "calib_seconds": 629.9949135780334,
+ "calib_loss": 86.39927768707275,
+ "calib_loss_rtn": 762.708740234375,
+ "settings": {
+  "seed": 0,
+  "kind": "expand"
+ },
+ "torch": "2.16.0+xpu",
+ "accuracy": 0.7176,
+ "agreement": 0.7194
+}

@@ -1,0 +1,30 @@
+{
+ "net": "taesdxl",
+ "method": "entropy",
+ "bytes_float": 4910690,
+ "bytes_int8": 1320011,
+ "ops_after_runtime_optimization": {
+  "float": {
+   "Conv": 35,
+   "Div": 1,
+   "Mul": 1,
+   "ReorderOutput": 1,
+   "Tanh": 1,
+   "Upsample": 3
+  },
+  "int8": {
+   "DequantizeLinear": 2,
+   "Div": 1,
+   "QLinearAdd": 10,
+   "QLinearConv": 35,
+   "QLinearMul": 1,
+   "QuantizeLinear": 1,
+   "Resize": 3,
+   "Tanh": 1,
+   "Transpose": 2
+  }
+ },
+ "float_onnx_vs_pytorch_max_abs": 5.0067901611328125e-06,
+ "onnxruntime": "1.32.0",
+ "calibration": "seed-0 calibration images of the project"
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kround"
+version = "1.0.0"
+description = "Round the weights of image networks to 3 and 4 bits so that the final picture changes least"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Kobkoon Janngam" }]
+dependencies = ["torch>=2.16", "numpy", "scipy", "numba", "safetensors", "pillow", "matplotlib"]
+
+[project.optional-dependencies]
+notebook = ["nbformat", "nbclient", "ipykernel"]
+
+[project.urls]
+Author = "https://kobkoon.optimizecoe.com"
+Repository = "https://github.com/KobkoonCoding/post-training-quantization-3bit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

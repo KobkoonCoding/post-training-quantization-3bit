@@ -1,0 +1,26 @@
+{
+ "net": "resnet8",
+ "method": "minmax",
+ "bytes_float": 315535,
+ "bytes_int8": 100030,
+ "ops_after_runtime_optimization": {
+  "float": {
+   "Conv": 9,
+   "Gemm": 1,
+   "ReduceMean": 1,
+   "ReorderOutput": 1
+  },
+  "int8": {
+   "DequantizeLinear": 2,
+   "QGemm": 1,
+   "QLinearAdd": 3,
+   "QLinearConv": 9,
+   "QuantizeLinear": 2,
+   "ReduceMean": 1,
+   "Transpose": 2
+  }
+ },
+ "float_onnx_vs_pytorch_max_abs": 5.7220458984375e-06,
+ "onnxruntime": "1.32.0",
+ "calibration": "seed-0 calibration images of the project"
+}

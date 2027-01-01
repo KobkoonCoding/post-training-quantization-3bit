@@ -1,0 +1,21 @@
+{
+ "net": "resnet8",
+ "method": "percentile",
+ "share_percent": {
+  "float": {
+   "Conv": 86.6,
+   "ReduceMean": 8.8,
+   "Gemm": 3.3,
+   "ReorderOutput": 1.3
+  },
+  "int8": {
+   "QLinearConv": 75.3,
+   "QLinearAdd": 8.5,
+   "QuantizeLinear": 4.4,
+   "DequantizeLinear": 3.7,
+   "Transpose": 3.3,
+   "QGemm": 2.8,
+   "ReduceMean": 2.0
+  }
+ }
+}

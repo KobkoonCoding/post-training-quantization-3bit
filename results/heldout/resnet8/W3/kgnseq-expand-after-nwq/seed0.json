@@ -1,0 +1,22 @@
+{
+ "net": "resnet8",
+ "bits": 3,
+ "method": "kgnseq",
+ "tag": "expand-after-nwq",
+ "seed": 0,
+ "split": "heldout",
+ "device": "cpu",
+ "calib_seconds": 63.75299859046936,
+ "calib_loss": 5.277374744415283,
+ "calib_loss_rtn": 762.708740234375,
+ "settings": {
+  "seed": 0,
+  "init": "results\\codes\\heldout\\resnet8\\W3\\nwq-lr0.03\\seed0.npz",
+  "kind": "expand",
+  "holdout": true
+ },
+ "torch": "2.16.0+xpu",
+ "accuracy": 0.8601,
+ "agreement": 0.9395,
+ "accuracy_perf200": 0.825
+}

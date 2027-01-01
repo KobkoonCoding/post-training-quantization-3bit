@@ -1,0 +1,9 @@
+{
+ "net": "resnet8",
+ "method": "percentile",
+ "split": "dev",
+ "accuracy_float": 93.02,
+ "accuracy_int8": 92.96,
+ "agreement": 98.78,
+ "images": 5000
+}

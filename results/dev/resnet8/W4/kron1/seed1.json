@@ -1,0 +1,18 @@
+{
+ "net": "resnet8",
+ "bits": 4,
+ "method": "kron1",
+ "tag": "",
+ "seed": 1,
+ "split": "dev",
+ "device": "cpu",
+ "calib_seconds": 6.009815692901611,
+ "calib_loss": 15.382110834121704,
+ "calib_loss_rtn": 125.1567029953003,
+ "settings": {
+  "seed": 1
+ },
+ "torch": "2.16.0+xpu",
+ "accuracy": 0.891,
+ "agreement": 0.9304
+}

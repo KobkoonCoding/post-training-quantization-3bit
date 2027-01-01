@@ -1,0 +1,35 @@
+{
+ "net": "resnet8",
+ "bits": 4,
+ "method": "brecq",
+ "tag": "official",
+ "seed": 1,
+ "split": "heldout",
+ "device": "cpu",
+ "calib_seconds": 910.7559156417847,
+ "calib_loss": 10.34722888469696,
+ "calib_loss_rtn": 125.1567029953003,
+ "settings": {
+  "seed": 1,
+  "cfg": {
+   "iters": 20000,
+   "batch": 32,
+   "lr": 0.001,
+   "weight": 0.01,
+   "b_start": 20.0,
+   "b_end": 2.0,
+   "warmup": 0.2,
+   "tau_start": 1.0,
+   "tau_end": 0.01,
+   "norm": false,
+   "crop": 0,
+   "ar": true,
+   "checkpoint": "results/cache/ckpt/heldout/resnet8/W4/brecq-official/seed1.pt",
+   "max_minutes": 40.0
+  }
+ },
+ "torch": "2.16.0+xpu",
+ "accuracy": 0.8622,
+ "agreement": 0.9335,
+ "accuracy_perf200": 0.86
+}
